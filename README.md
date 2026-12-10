@@ -8,7 +8,7 @@ A modular, offline-first personal media catalog and review application built wit
 
 | Main Categories | Subcategories & Color Coding| Media Grid & Status Borders| Multi-API Search & Entry | Profile | Custom Statuses |
 |:--:|:--:|:--:|:--:|:--:|:--:|
-| <img src="docs/screenshots/Categories.jpg" width="210" alt="Main Categories"/> | <img src="docs/screenshots/SubCategory.jpg" width="210" alt="Subcategories"/> | <img src="docs/screenshots/MediaList.jpg" width="210" alt="Media Grid"/> | <img src="docs/screenshots/MediaAdd.jpg" width="210" alt="Add Media Modal"/> | <img src="docs/screenshots/Profile.jpg" width="210" alt="Profile"/> | <img src="docs/screenshots/Statuses.jpg" width="210" alt="Statuses"/>
+| <img src="docs/screenshots/Categories.jpg" width="210" height="480" alt="Main Categories"/> | <img src="docs/screenshots/SubCategory.jpg" width="210" height="480" alt="Subcategories"/> | <img src="docs/screenshots/MediaList.jpg" width="210" height="480" alt="Media Grid"/> | <img src="docs/screenshots/MediaAdd.jpg" width="210" height="480" alt="Add Media Modal"/> | <img src="docs/screenshots/Profile.jpg" width="210" height="480" alt="Profile"/> | <img src="docs/screenshots/Statuses.jpg" width="210" height="480" alt="Statuses"/>
 
 ---
 
